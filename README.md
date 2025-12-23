@@ -11,7 +11,7 @@ Not available publicly as I can't afford residential proxies cost is increasing 
 
 ### client (Extension)
 ```
-git clone https://github.com/himanshu8443/FlipKart-Price-Tracker.git
+git clone https://github.com/124ch0063-creator/FlipKart-Price-Tracker.git
 cd FlipKart-Price-Tracker
 npm install
 ```
@@ -32,9 +32,6 @@ npm run dev
 ```
 env
 ```
-MAIL_HOST = smtp.gmail.com  (host for nodemailer)
-MAIL_USER = kumarhimanshusangwan@gmail.com (sender mail for nodmailer)
-MAIL_PASS = pass for nodemailer
 
 Proxy_URL = http://brd-cd:22020 (works without proxy in local but to deploy API on server proxy is required most VPS IPs are banned by Flipkart only residential proxies will work)
 ```
